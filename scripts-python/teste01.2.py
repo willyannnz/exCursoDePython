@@ -1,0 +1,6 @@
+print('======DESAFIO 02======')
+print('Escreva a sua data de nascimento!')
+dia=input('Qual dia?')
+mes=input('Qual o mês?')
+ano=input('Qual o ano?')
+print('Você nasceu no dia',dia,'de',mes,'de',ano+'.')
